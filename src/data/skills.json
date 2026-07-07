@@ -1,0 +1,7 @@
+[
+  { "category": "Backend", "items": ["Python", "FastAPI", "Node.js", "Express", "Django", "Gin"] },
+  { "category": "Databases", "items": ["MongoDB", "Redis", "MySQL", "PostgreSQL"] },
+  { "category": "DevOps", "items": ["Docker", "Azure", "Git", "GitHub Actions"] },
+  { "category": "AI", "items": ["OpenAI", "Gemini", "LangChain", "RAG", "Prompt Engineering"] },
+  { "category": "Concepts", "items": ["REST APIs", "System Design", "WebSockets", "Celery", "CI/CD", "Testing"] }
+]

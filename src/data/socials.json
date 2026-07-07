@@ -1,0 +1,6 @@
+[
+  { "id": "github", "label": "GitHub", "short": "GH", "url": "https://github.com/sandeepm001" },
+  { "id": "linkedin", "label": "LinkedIn", "short": "in", "url": "https://linkedin.com/in/sandeep-muthyala" },
+  { "id": "leetcode", "label": "LeetCode", "short": "LC", "url": "https://leetcode.com/sandeepm167" },
+  { "id": "email", "label": "Email", "short": "@", "url": "mailto:sandeepm9392@gmail.com" }
+]

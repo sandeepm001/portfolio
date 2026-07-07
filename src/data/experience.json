@@ -1,0 +1,28 @@
+[
+  {
+    "id": "big-air-labs",
+    "date": "JUL 2025 — PRESENT",
+    "role": "Backend Developer",
+    "company": "Big AIR Labs (IAI Solutions)",
+    "summary": "Built scalable AI-powered financial auditing platform with async processing pipelines.",
+    "bullets": [
+      "Designed and developed scalable backend services using Python, FastAPI, MongoDB, and REST APIs for an AI-powered financial auditing platform",
+      "Developed asynchronous processing pipelines using Celery, Redis, and Server-Sent Events to handle high-volume financial transaction processing",
+      "Integrated third-party APIs, deployed services on Azure using Docker, and participated in debugging, performance optimization, and production deployments"
+    ],
+    "tags": ["FastAPI", "Redis", "Celery", "MongoDB", "Azure", "Docker"]
+  },
+  {
+    "id": "vidya",
+    "date": "APR 2024 — NOV 2024",
+    "role": "Backend Developer",
+    "company": "Vidya",
+    "summary": "Built 15+ REST APIs and a real-time corporate bus booking platform.",
+    "bullets": [
+      "Designed and developed 15+ RESTful APIs using Node.js, Express.js, and MongoDB, supporting core business workflows across admin and employee modules",
+      "Implemented JWT authentication and role-based access control across 3+ user roles",
+      "Built real-time bus booking system for corporate clients with MongoDB indexing, improving query lookup speed by ~40%"
+    ],
+    "tags": ["JWT Authentication", "MongoDB Optimization", "Node.js", "Express.js"]
+  }
+]
