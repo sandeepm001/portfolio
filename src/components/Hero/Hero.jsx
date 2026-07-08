@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 
 export default function Hero({ profile }) {
-  const initials = `${profile.firstName[0]}${profile.lastName[0]}`;
+  // const initials = `${profile.firstName[0]}${profile.lastName[0]}`;
 
   return (
     <header
@@ -84,8 +84,15 @@ export default function Hero({ profile }) {
         </span>
 
         {/* Swap this div for a real photo (grayscale works well) once you have one */}
-        <div className="absolute inset-[8%] rounded-full bg-gradient-to-br from-gray-300 via-gray-700 to-ink overflow-hidden flex items-center justify-center shadow-[0_30px_60px_-20px_rgba(17,24,39,0.35)]">
-          <span className="font-heading text-white/85 font-bold text-5xl">{initials}</span>
+        <div
+          className="absolute inset-[8%] overflow-hidden"
+          style={{ borderRadius: '0 0 50% 50%/ 0 0 15% 15%' }}
+        >
+          <img
+            src={profile.image}
+            alt="Profile"
+            className="w-full h-full object-cover object-top"
+          />
         </div>
       </motion.div>
     </header>
