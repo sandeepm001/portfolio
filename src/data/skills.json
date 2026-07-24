@@ -1,7 +1,7 @@
 [
-  { "category": "Backend", "items": ["Python", "FastAPI", "Node.js", "Express", "Django", "Gin"] },
+  { "category": "Backend", "items": ["Python","Go","FastAPI","Flask", "Node.js", "Express.js"] },
   { "category": "Databases", "items": ["MongoDB", "Redis", "MySQL", "PostgreSQL"] },
   { "category": "DevOps", "items": ["Docker", "Azure", "Git", "GitHub Actions"] },
-  { "category": "AI", "items": ["OpenAI", "Gemini", "LangChain", "RAG", "Prompt Engineering"] },
-  { "category": "Concepts", "items": ["REST APIs", "System Design", "WebSockets", "Celery", "CI/CD", "Testing"] }
+  { "category": "AI/ML", "items": ["LLM's","OpenAI", "Gemini", "LangChain", "RAG", "Prompt Engineering", "Tool Calling"] },
+  { "category": "System", "items": ["REST APIs", "System Design", "WebSockets", "Celery", "CI/CD", "Testing"] }
 ]

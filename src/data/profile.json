@@ -9,12 +9,11 @@
   "location": "Bengaluru, Karnataka, India",
   "email": "sandeepm9392@gmail.com",
   "phone": "+919392825426",
-  "resumeUrl": "/Resume_sandeep_SE.pdf",
+  "resumeUrl": "/Resume_Sandeep_Re..pdf",
   "image": "/profile.png",
-  "focusAreas": ["FastAPI", "Distributed Systems", "REST APIs", "AI Integrations", "MongoDB", "Redis"],
+  "focusAreas": ["Python","FastAPI", "Distributed Systems", "REST APIs", "AI Integrations", "SQL & NoSQL", "Redis"],
   "stats": [
-    { "value": "1+", "label": "Years Experience" },
-    { "value": "15+", "label": "Projects" },
+    { "value": "2+", "label": "Years Experience" },
     { "value": "400+", "label": "LeetCode Problems" },
     { "value": "10+", "label": "Backend Technologies" }
   ]

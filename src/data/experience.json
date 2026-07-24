@@ -13,10 +13,10 @@
     "tags": ["FastAPI", "Redis", "Celery", "MongoDB", "Azure", "Docker"]
   },
   {
-    "id": "vidya",
-    "date": "APR 2024 — NOV 2024",
+    "id": "BanaoTechnologies",
+    "date": "APR 2024 — July 2025",
     "role": "Backend Developer",
-    "company": "Vidya",
+    "company": "BanaoTechnologies",
     "summary": "Built 15+ REST APIs and a real-time corporate bus booking platform.",
     "bullets": [
       "Designed and developed 15+ RESTful APIs using Node.js, Express.js, and MongoDB, supporting core business workflows across admin and employee modules",

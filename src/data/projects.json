@@ -1,20 +1,11 @@
 [
   {
-    "id": "task-tracker",
-    "label": "AI TASK TRACKER",
-    "title": "AI-Powered Task Tracker Bot",
-    "description": "Real-time Slack bot for task assignment, reminders, and LLM-based intent detection with tool-calling for content flagging.",
-    "tags": ["Slack Integration", "LLM Tool Calling", "Redis", "Celery", "MongoDB", "FastAPI"],
-    "github": "https://github.com/sandeepm001",
-    "demo": null
-  },
-  {
     "id": "rag-qa",
     "label": "RAG DOCUMENT QA",
     "title": "RAG-Based Document Q&A System",
     "description": "End-to-end RAG pipeline ingesting, chunking, and embedding documents for grounded Q&A with source citation.",
     "tags": ["FastAPI", "LangChain", "OpenAI", "ChromaDB"],
-    "github": "https://github.com/sandeepm001",
+    "github": "https://github.com/sandeepm001/Rag_llm",
     "demo": null
   },
   {
@@ -23,6 +14,15 @@
     "title": "Full-Stack E-Commerce Platform",
     "description": "End-to-end platform with JWT auth, shopping cart, Stripe payments, and an optimized admin dashboard.",
     "tags": ["React", "Node", "MongoDB", "Stripe"],
+    "github": "https://github.com/sandeepm001/Ecommerce.AI",
+    "demo": null
+  },
+    {
+    "id": "task-tracker",
+    "label": "AI TASK TRACKER",
+    "title": "AI-Powered Task Tracker Bot",
+    "description": "Real-time Slack bot for task assignment, reminders, and LLM-based intent detection with tool-calling for content flagging.",
+    "tags": ["Slack Integration", "LLM Tool Calling", "Redis", "Celery", "MongoDB", "FastAPI"],
     "github": "https://github.com/sandeepm001",
     "demo": null
   }
