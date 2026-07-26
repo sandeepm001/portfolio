@@ -1,4 +1,5 @@
 # Sandeep Muthyala — Portfolio
+<img width="1919" height="975" alt="Screenshot 2026-07-07 105033" src="https://github.com/user-attachments/assets/17f28961-40e4-42aa-aaeb-e2f43d39f549" />
 
 Personal portfolio
 
